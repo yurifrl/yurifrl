@@ -47,7 +47,7 @@ previous:
         - "Led incident response and blameless postmortems through the World Cup, with 61 incidents tracked in incident.io across the tournament and 29 of them inside match war-room windows. Took on-call for a Kafka consumer-lag incident on the ledger cluster that hit settlement and sports services, and traced it to asymmetric broker saturation with CloudWatch. Built Incident Review Admin, which prepares recurring reviews with automated slides, action-item follow-up and AI-assisted investigation."
         - "Built the company's SLO and incident-response practice and hosted a weekly incident-learning session for engineering."
         - "Led the Watch Tower portal and the main war rooms for large-scale event operations."
-    - title: "Senior Site Reliability Engineer - CloudWalk"
+    - title: "Staff Site Reliability Engineer - CloudWalk"
       contents:
         - "Migrated Postgres databases between providers with zero downtime and no data loss."
         - "Created an internal CLI that runs every company application locally in an environment as close to production as possible."
