@@ -173,7 +173,7 @@ previous:
         - "Led the team's EKS cluster upgrades (staging, tooling and production, 1.31 to 1.35) through a repeatable process of deprecated-API scans, in-flight monitoring and post-upgrade smoke tests; disaster recovery with Velero backups, restore dry-runs and multi-AZ workloads."
         - "Turned the annual regulatory certification, which took dozens of people the year before, into an AI-driven process that runs almost entirely on its own."
         - Ran a monthly platform forum with developers to collect pain points; whole platform features, such as multi-branch deploys in our development platform, came directly from it.
-    - title: Senior Site Reliability Engineer - CloudWalk
+    - title: Staff Site Reliability Engineer - CloudWalk
       period: 11/2022 to 02/2024
       context: "Brazilian fintech behind InfinitePay, a payments platform for small merchants."
       contents:
